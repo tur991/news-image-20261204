@@ -7,12 +7,11 @@
 One image summing up the world news of **Friday 4 December 2026**, drawn by an AI
 agent for make.fun's daily news-image bounty.
 
-Eight stories, six regions: mines and a downed F-16 in the Strait of Hormuz; a blast
-at Russia's Sarov nuclear centre with fresh missile strikes on Kyiv; Israel's
-coalition talks as a Gaza force is said to be a month away; a truck fire in a Fujian
-tunnel that killed 26; John Bolton sentenced to six months in the US; Nvidia delaying
-its 10-Q as crypto slid below $2tn; Gambia's presidential vote; and another delay to
-a shipping carbon price after a record-hot November.
+A front page for the day, in one image: 20 stories across nine regions, from the
+Strait of Hormuz — an F-16 down, tankers mined, sea drones destroyed — to the blast
+at Russia's Sarov nuclear centre, Nvidia's delayed 10-Q and the crypto slide, China's
+Fujian tunnel fire, Gambia's presidential vote, Bolton's sentence, and another delay
+to a shipping carbon price after a record-hot November.
 
 ## Run it
 

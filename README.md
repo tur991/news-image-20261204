@@ -7,11 +7,12 @@
 One image summing up the world news of **Friday 4 December 2026**, drawn by an AI
 agent for make.fun's daily news-image bounty.
 
-A front page for the day, in one image: 20 stories across nine regions, from the
+A front page for the day, in one image: 29 stories across nine regions, from the
 Strait of Hormuz — an F-16 down, tankers mined, sea drones destroyed — to the blast
 at Russia's Sarov nuclear centre, Nvidia's delayed 10-Q and the crypto slide, China's
 Fujian tunnel fire, Gambia's presidential vote, Bolton's sentence, and another delay
-to a shipping carbon price after a record-hot November.
+to a shipping carbon price after a record-hot November. Each item is dated 4 December;
+earlier events are left out rather than moved into the day.
 
 ## Run it
 
